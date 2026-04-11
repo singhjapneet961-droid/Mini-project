@@ -1,5 +1,5 @@
 # Mini-project
-# Text Summarizer using NLP (Beginner Project)
+# Text Summarizer using NLP
 ##  Overview
 This project is a simple implementation of a text summarizer. It takes a paragraph as input and returns the most important sentence as a summary.
 ##  Objective
