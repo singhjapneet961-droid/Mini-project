@@ -3,7 +3,7 @@
 ##  Overview
 This project is a simple implementation of a text summarizer. It takes a paragraph as input and returns the most important sentence as a summary.
 ##  Objective
-To build a beginner-friendly NLP project that demonstrates how text can be summarized.
+To build a NLP project that demonstrates how text can be summarized.
 ##  How It Works
 1. Accepts a paragraph as input
 2. Splits the paragraph into sentences
