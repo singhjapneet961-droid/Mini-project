@@ -12,13 +12,15 @@ To build a NLP project that demonstrates how text can be summarized.
 5. Selects the sentence with the highest score
 ## Example:
 ### Input:
-Natural Language Processing is a field of AI. It helps computers understand human language. It is widely used.
+Natural Language Processing (NLP) is a field of artificial intelligence that helps computers understand human language. It is used in applications like chatbots, translation systems, and voice assistants. NLP allows machines to read, analyze, and respond to text or speech. It improves communication between humans and computers. Many companies use NLP to analyze customer feedback and improve services. Although NLP has made great progress, it still faces challenges in understanding context and emotions.
 ### Output:
-It helps computers understand human language
+Summary:
+- Although NLP has made great progress, it still faces challenges in understanding context and emotions
+- NLP allows machines to read, analyze, and respond to text or speech
+- It is used in applications like chatbots, translation systems, and voice assistants
 ## Limitations
-* Does not remove stopwords (like "is", "the")
-* Uses simple sentence splitting
-* Does not understand meaning (only word frequency)
+* Does not remove stopwords (like "is", "the").
+* Does not understand meaning. 
 ## Future Improvements
-* Add stopword removal
-* Use NLP libraries like NLTK
+* Add stopword removal.
+* Use NLP libraries.
