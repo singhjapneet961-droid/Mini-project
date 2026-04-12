@@ -68,6 +68,12 @@ Summary:
 ## Future Improvements
 * Add stopword removal.
 * Use NLP libraries.
+## Goal
+- Understand the fundamentals of Natural Language Processing  
+- Implement text summarization without external libraries  
+- Build a simple and modular Python project  
+- Develop a strong foundation for advanced NLP projects  
 ## Conclusion
 This project demonstrates a basic approach to text summarization using word frequency. It is simple and effective for small texts.
-
+## License
+This project is created for educational purposes and is free to use for learning and academic work.
