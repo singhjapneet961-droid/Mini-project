@@ -10,6 +10,7 @@ To build a NLP project that demonstrates how text can be summarized.
 3. Counts frequency of each word.
 4. Assigns a score to each sentence.
 5. Selects the sentence with the highest score.
+Input Text → Sentence Splitting → Word Frequency → Sentence Scoring → Summary
 ## Setup Instructions
 ### Ensure Python is installed
 Python 3.8 or above is recommended.
@@ -17,6 +18,27 @@ Python 3.8 or above is recommended.
 Run the project from the root directory:
 ```
 python -m core.main
+```
+## Project Structure
+```
+summarix/
+├── configs/
+│   ├── __init__.py
+│   └── configs.py
+│
+├── core/
+│   ├── __init__.py
+│   └── main.py
+│
+├── data/
+│   ├── __init__.py
+│   ├── data_loader.py
+│   ├── unprocessed_data.txt
+│   └── processed/
+│       └── processed.txt  
+│
+├── README.md
+├── .gitignore
 ```
 ## Example:
 ### Input:
