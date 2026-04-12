@@ -13,7 +13,10 @@ To build a NLP project that demonstrates how text can be summarized.
 Input Text → Sentence Splitting → Word Frequency → Sentence Scoring → Summary
 ## Setup Instructions
 ### 1. Clone Repository
-git clone 
+```
+git clone https://github.com/singhjapneet961-droid/Mini-project.git
+cd Mini-project
+```
 ### 2.Ensure Python is installed
 Python 3.8 or above is recommended.
 ## How to Run
