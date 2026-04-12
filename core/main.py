@@ -1,12 +1,18 @@
-from data_loader import file_loader, save_processed_data, save_summary
-from preprocess import preprocess_pipeline
+import sys
+import os
+
+sys.path.append(os.path.dirname(os.path.dirname(__file__)))
+from data.data_loader import file_loader, save_processed_data, save_summary
+from preprocessing import data_preprocesser, stopword_remover
+from configs.configs import STOPWORDS
 
 
 # Load data instead of hardcoding
 text = file_loader()
 
 # Preprocess (tokens)
-tokens = preprocess_pipeline(text)
+tokens = data_preprocesser(text)
+tokens = stopword_remover(tokens)
 
 # Save processed data
 save_processed_data(tokens)

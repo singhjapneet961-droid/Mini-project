@@ -1,2 +1,4 @@
 Summary:
-- natural language processing nlp field artificial intelligence helps computers understand human language used applications like chatbots translation systems voice assistants nlp allows machines read analyze respond text speech improves communication between humans computers many companies use nlp analyze customer feedback improve services although nlp has made great progress still faces challenges understanding context emotions
+- Although NLP has made great progress, it still faces challenges in understanding context and emotions
+- NLP allows machines to read, analyze, and respond to text or speech
+- It is used in applications like chatbots, translation systems, and voice assistants
