@@ -11,11 +11,7 @@ To build a NLP project that demonstrates how text can be summarized.
 4. Assigns a score to each sentence
 5. Selects the sentence with the highest score.
 ## Setup Instructions
-### 1. Clone the repository
-```
-
-```
-### 2. Ensure Python is installed
+### Ensure Python is installed
 Python 3.8 or above is recommended.
 ## How to Run
 Run the project from the root directory:
