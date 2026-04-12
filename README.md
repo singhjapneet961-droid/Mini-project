@@ -12,7 +12,9 @@ To build a NLP project that demonstrates how text can be summarized.
 5. Selects the sentence with the highest score.
 Input Text → Sentence Splitting → Word Frequency → Sentence Scoring → Summary
 ## Setup Instructions
-### Ensure Python is installed
+### 1. Clone Repository
+
+### 2.Ensure Python is installed
 Python 3.8 or above is recommended.
 ## How to Run
 Run the project from the root directory:
