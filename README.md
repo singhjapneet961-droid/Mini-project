@@ -10,6 +10,7 @@ To build a NLP project that demonstrates how text can be summarized.
 3. Counts frequency of each word.
 4. Assigns a score to each sentence.
 5. Selects the sentence with the highest score.
+
 Input Text → Sentence Splitting → Word Frequency → Sentence Scoring → Summary
 ## Setup Instructions
 ### 1. Clone Repository
