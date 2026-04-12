@@ -29,22 +29,25 @@ python -m core.main
 ```
 summarix/
 ├── configs/
-│   ├── __init__.py
-│   └── configs.py
+│ ├── init.py
+│ └── configs.py
 │
 ├── core/
-│   ├── __init__.py
-│   └── main.py
+│ ├── init.py
+│ ├── main.py
+│ └── preprocessing.py
 │
 ├── data/
-│   ├── __init__.py
-│   ├── data_loader.py
-│   ├── unprocessed_data.txt
-│   └── processed/
-│       └── processed.txt  
+│ ├── init.py
+│ ├── data_loader.py
+│ ├── unprocessed_data.txt
+│ └── processed/
+│ ├── processed.txt
+│ └── summary.txt
 │
-├── README.md
+├── .gitattributes
 ├── .gitignore
+├── README.md
 ```
 ## Example:
 ### Input:
