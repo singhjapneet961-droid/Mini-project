@@ -5,10 +5,10 @@ This project is a simple implementation of a text summarizer. It takes a paragra
 ##  Objective
 To build a NLP project that demonstrates how text can be summarized.
 ##  How It Works
-1. Accepts a paragraph as input
-2. Splits the paragraph into sentences
-3. Counts frequency of each word
-4. Assigns a score to each sentence
+1. Accepts a paragraph as input.
+2. Splits the paragraph into sentences.
+3. Counts frequency of each word.
+4. Assigns a score to each sentence.
 5. Selects the sentence with the highest score.
 ## Setup Instructions
 ### Ensure Python is installed
@@ -23,13 +23,13 @@ python -m core.main
 Natural Language Processing (NLP) is a field of artificial intelligence that helps computers understand human language. It is used in applications like chatbots, translation systems, and voice assistants. NLP allows machines to read, analyze, and respond to text or speech. It improves communication between humans and computers. Many companies use NLP to analyze customer feedback and improve services. Although NLP has made great progress, it still faces challenges in understanding context and emotions.
 ### Output:
 Summary:
-- Although NLP has made great progress, it still faces challenges in understanding context and emotions
-- NLP allows machines to read, analyze, and respond to text or speech
+- Although NLP has made great progress, it still faces challenges in understanding context and emotions.
+- NLP allows machines to read, analyze, and respond to text or speech.
 - It is used in applications like chatbots, translation systems, and voice assistants.
 ## Advantages
-- Simple and easy to implement
-- Fast processing
-- Beginner-friendly approach
+- Simple and easy to implement.
+- Fast processing.
+- Beginner-friendly approach.
 ## Limitations
 * Does not remove stopwords (like "is", "the").
 * Does not understand meaning.
